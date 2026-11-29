@@ -935,13 +935,43 @@ def _run_sft_epochs(lm, lora, encoded_tr, encoded_val, pad_id, epochs=3, batch_s
     return dict(best_epoch=best_ep, best_val_loss=round(best_val, 4), history=history)
 
 
+def _add_lora(model, r=16, alpha=32.0):
+    """Wrap attention and MLP linear layers with low-rank LoRA adapters (fp32 A/B, zero-init B)."""
+    import torch
+    import torch.nn as nn
+
+    class _LoRA(nn.Module):
+        def __init__(self, base):
+            super().__init__()
+            self.base, self.scale = base, alpha / r
+            dev = base.weight.device
+            self.A = nn.Parameter(torch.empty(r, base.in_features, device=dev))
+            self.B = nn.Parameter(torch.empty(base.out_features, r, device=dev))
+            with torch.no_grad():
+                self.A.normal_().div_(math.sqrt(base.in_features))
+                self.B.zero_()
+
+        def forward(self, x):
+            return self.base(x) + (x @ self.A.t().to(x.dtype)) @ self.B.t().to(x.dtype) * self.scale
+
+    out = {}
+    for li, layer in enumerate(model.model.layers):
+        for pname in ("self_attn", "mlp"):
+            parent = getattr(layer, pname)
+            for n, ch in list(parent.named_children()):
+                if isinstance(ch, nn.Linear):
+                    lo = _LoRA(ch)
+                    setattr(parent, n, lo)
+                    out[f"{li}.{pname}.{n}"] = lo
+    return out
+
+
 def train_lora_sft(student_name, system_prompt, qa_train, qa_val=(), epochs=4, batch_size=8,
                    lr=1.5e-4, label_smoothing=0.05, max_len=512, seed=0, device="cuda"):
-    import plainspeak as ps
     tok, lm = _load_student_base(student_name, device=device, dtype_str="auto")
     for p in lm.parameters():
         p.requires_grad_(False)
-    lora = ps.add_lora(lm)
+    lora = _add_lora(lm)
     enc_tr = _encode_qa_pairs(tok, system_prompt, qa_train, max_len=max_len)
     enc_va = _encode_qa_pairs(tok, system_prompt, qa_val, max_len=max_len)
     info = _run_sft_epochs(
@@ -1254,7 +1284,6 @@ def cmd_build(a):
         if torch.cuda.is_available():
             torch.cuda.empty_cache()
 
-        import plainspeak as ps
         rnd_rep = random.Random(a.seed + 313)
         for st_name in students:
             slug = model_slug(st_name)
@@ -1277,7 +1306,7 @@ def cmd_build(a):
             s_tok, lm = _load_student_base(st_name, device=a.device, dtype_str="auto")
             for p in lm.parameters():
                 p.requires_grad_(False)
-            lora = ps.add_lora(lm)
+            lora = _add_lora(lm)
             _restore_lora(lora, r1_snaps[st_name])
 
             enc_ref = _encode_qa_pairs(s_tok, sys_nospec, ref_items)

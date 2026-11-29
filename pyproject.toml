@@ -11,7 +11,8 @@ requires-python = ">=3.10"
 dependencies = [
     "torch",
     "transformers",
-    "peft",
+    "accelerate",
+    "safetensors",
 ]
 
 [project.scripts]
