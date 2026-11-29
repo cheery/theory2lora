@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theory2lora"
+version = "0.2.0"
+description = "Verified .thought semantic spec compiler, deterministic linter, and context-distilled local LoRA builder."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "transformers",
+    "peft",
+]
+
+[project.scripts]
+theory2lora = "theory2lora:main"
+designed-lint = "designed_lint:main"
+
+[tool.setuptools]
+py-modules = [
+    "theory2lora",
+    "designed_lint",
+    "designed_lang",
+    "designed_drs",
+    "designed_discourse",
+    "designed_surface",
+    "designed_nounmap",
+    "designed_verbmap",
+]

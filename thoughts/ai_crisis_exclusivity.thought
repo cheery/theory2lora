@@ -1,0 +1,12 @@
+# AI & Joblessness — Strategy 1: Exclusivity by Elimination (replacing bare 'only' with explicit refutations)
+s1 [assume]                                   REPLACE +~fut :agent «AI» :theme work +most
+s2 [seen]                                     LOSE +~pres :agent person +~pl :theme «income» :condition REPLACE +~pres :theme work :of #person ;
+s3 [inf ~lo <- s1, s2]                        LOSE +~fut +~so +~lo :agent person +~pl +most :theme «income»
+s4 [goal]                                     PREVENT +~advise :agent we :theme @s3
+s5 [seen]                                     CUT +~pres :agent «market» +~gen :theme cost +labor :condition BE +~pres +«cheaper» :theme «AI» ;
+s6 [assume]                                   PREVENT +~fut +not :agent «market» +~gen :theme @s3 :cause CUT +~pres :agent «market» +~gen :theme cost +labor ;
+s7 [assume]                                   PREVENT +~able +not :agent «retraining» +individual :theme @s3 :condition REPLACE +~fut :agent «AI» :theme work +most ;
+s8 [assume]                                   PREVENT +~able :agent rule +~pl +public :theme @s3 :source «lawmaker» +~pl
+s9 [assume]                                   ADOPT +~fut +not :agent @ «lawmaker» :theme @ rule :condition PRESSURE +not :agent «movement» +political :patient @ «lawmaker» ;
+s10 [assume]                                  PRESSURE +~able :agent «movement» +political :patient @ «lawmaker» :condition BUILD +~pres :agent we :theme #movement ;
+s11 [inf ~lo <- s3, s4, s6, s7, s8, s9, s10]  BUILD +~advise +~so +~lo :agent we :theme @ «movement»

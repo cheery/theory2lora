@@ -1,0 +1,9 @@
+# AI & Joblessness — Strategy 2: Comparative / Pragmatic (drop brittle 'only', argue best-known lever)
+s1 [assume]                      REPLACE +~fut :agent «AI» :theme work +most
+s2 [seen]                        LOSE +~pres :agent person +~pl :theme «income» :condition REPLACE +~pres :theme work :of #person ;
+s3 [inf ~lo <- s1, s2]           LOSE +~fut +~so +~lo :agent person +~pl +most :theme «income»
+s4 [goal]                        PREVENT +~advise :agent we :theme @s3
+s5 [assume]                      PREVENT +~able :agent «movement» +political :theme @s3 :instrument rule +~pl +public
+s6 [seen]                        KNOW +~pres +not :agent we :theme method +other :that PREVENT +~able :agent #method :theme @s3 ;
+s7 [goal]                        HELP +~advise :agent we :theme @ «movement» :condition PREVENT +~able :agent @ «movement» :theme @s3 ;
+s8 [inf ~lo <- s3, s4, s5, s6, s7] HELP +~advise +~so +~lo :agent we :theme @ «movement»

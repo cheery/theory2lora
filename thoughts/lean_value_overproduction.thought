@@ -1,0 +1,13 @@
+# Lean for Human & AI Work — Shard 8: Value, Overproduction (Muda), and Questioning Features into Existence
+# Principles:
+#   - Value is defined strictly by the downstream receiver/user, not by output volume or activity.
+#   - Overproduction (unpulled output/code) is the worst waste (especially in AI work).
+#   - "Question features into existence": do not build a feature unless questioning proves real user need.
+s1 [seen]  DEFINE +~pres :agent «receiver» +~the :theme «value» +~the
+s2 [seen]  DEFINE +~pres +not :agent «volume» +~the :theme «value» +~the
+s3 [seen]  CREATE +~pres :agent «overproduction» +~the :theme «waste» +~pl :cause BUILD +~pres :agent worker +~gen :theme «feature» +«unpulled» ;
+s4 [seen]  CREATE +~pres :agent «overproduction» +~the :theme «queue» +~pl +«review»
+s5 [seen]  EXCEED +~pres :agent «overproduction» +~the :theme «waste» +other :location «ai_work»
+s6 [seen]  QUESTION +~advise :agent team +~the :theme «feature» +new :time «before» :purpose CHECK :agent #team :theme need +real
+s7 [seen]  BUILD +~advise :agent team +~the :theme «feature» +new :condition PROVE +~pres :agent «questioning» +~the :theme need +real ;
+s8 [seen]  BUILD +~advise +not :agent team +~the :theme «feature» +new :condition PROVE +~pres +not :agent «questioning» +~the :theme need +real ;

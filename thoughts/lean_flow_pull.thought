@@ -1,0 +1,9 @@
+# Lean for Human & AI Work — Shard 6: Flow, Small Batches, WIP Limits, and Pull
+# Principles: Flow & Pull (small batches expose defects early; pull beats push and 100% local utilization).
+s1 [seen]  CREATE +~pres :agent «push» +~the :theme «queue» +~pl +hidden :condition EXCEED +~pres :agent work +new :theme capacity +«downstream» ;
+s2 [seen]  CREATE +~pres :agent «utilization» +full :theme «queue» +~pl +hidden
+s3 [seen]  DELAY +~pres :agent «batch» +large :theme «feedback» +~the
+s4 [seen]  EXPOSE +~pres :agent «batch» +small :theme «defect» +~pl +early
+s5 [seen]  SMOOTH +~pres :agent «pull» +~the :theme «flow» +~the :condition LIMIT +~pres :agent team +~the :theme «wip» +~the ;
+s6 [seen]  START +~advise :agent team +~the :theme work +new :condition BE +~pres :theme capacity +«downstream» :attribute ready ;
+s7 [seen]  START +~advise +not :agent team +~the :theme work +new :condition BE +~pres +not :theme capacity +«downstream» :attribute ready ;

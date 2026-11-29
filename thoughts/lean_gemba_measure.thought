@@ -1,0 +1,17 @@
+# Lean for Human & AI Work — Shard 5: Gemba, Measurement, Go-and-Show, and Full PDCA Cycles
+# Principles:
+#   - "Go and look rather than guess. Go and show, the conflicts are resolved by measurement."
+#   - "PDCA: Plan (write down goal and expectations) -> Do -> Check/Study (see if expectations were filled and how) -> Act (according to the results)."
+s1 [seen]  MISS +~pres :agent team +~gen :theme cause +real :condition GUESS +~pres :agent #team :theme #cause ;
+s2 [seen]  FIND +~pres :agent team +~gen :theme fact +~pl +real :condition LOOK +~pres :agent #team :location «gemba» ;
+s3 [seen]  RESOLVE +~pres +not :agent opinion +~pl :theme «conflict» +~gen
+s4 [seen]  RESOLVE +~pres :agent «measurement» +~gen :theme «conflict» +~gen :condition SHOW +~pres :agent team +~the :theme evidence +~the ;
+s5 [seen]  WRITE +~advise :agent team +~the :theme «expectation» +~pl :time «before» :purpose «plan»
+s6 [seen]  WRITE +~advise :agent team +~the :theme «goal» +~the :time «before» :purpose «plan»
+s7 [seen]  HIDE +~pres :agent «hindsight» +~the :theme truth +~the :condition WRITE +~pres +not :agent team +~the :theme «expectation» +~pl ;
+s8 [seen]  REDUCE +~pres :agent «pdca» +small :theme risk +~the :condition CHANGE +~pres :agent team +~the :theme factor +single ;
+s9 [seen]  STUDY +~advise :agent team +~the :theme result +measured :purpose COMPARE :agent #team :theme «expectation» +~pl
+s10 [seen]  KEEP +~advise :agent team +~the :theme change +~the :condition IMPROVE +~pres :agent #change :theme result +measured ;
+s11 [seen]  DROP +~advise :agent team +~the :theme change +~the :condition IMPROVE +~pres +not :agent #change :theme result +measured ;
+s12 [goal]  RESOLVE +~advise :agent team +~the :theme «conflict» +~gen
+s13 [inf <- s1, s2, s3, s4, s12]  SHOW +~advise +~so :agent team +~the :theme evidence +~the :instrument «measurement» +~gen

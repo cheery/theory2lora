@@ -1,0 +1,9 @@
+# Lean practice with beginning practitioners (Goal C worked example)
+# Principle: "With beginning practitioners lean practice requires mechanical checks, put in there by the practitioners themselves, or the work eventually diverges away from lean."
+s1 [seen]                              BE +~pres :theme «practitioner» +~pl :attribute «beginner»
+s2 [seen]                              DRIFT +~fut :theme work +~the :source «lean» :condition HAVE +~pres +not :agent @ «practitioner» :theme check +~pl +«mechanical» ;
+s3 [seen]                              FOLLOW +~pres +not :agent @ «practitioner» :theme check +~pl +«mechanical» :condition CREATE +not :agent @ «practitioner» :theme #check ;
+s4 [assume]                            CREATE +~able :agent @ «practitioner» :theme check +~pl +«mechanical» :condition GET +~pres :agent @ «practitioner» :theme «guidance» ;
+s5 [seen]                              KEEP +~pres :agent @ «practitioner» :theme @ work :location «lean» :condition FOLLOW +~pres :agent @ «practitioner» :theme check +~pl +«mechanical» ;
+s6 [goal]                              PREVENT +~advise :agent @ «practitioner» :theme @s2
+s7 [inf ~lo <- s1, s2, s3, s4, s5, s6] GIVE +~advise +~so +~lo :theme «guidance» :recipient @ «practitioner» :purpose CREATE :agent @ «practitioner» :theme check +~pl +«mechanical»

@@ -1,0 +1,8 @@
+# Lean for Human & AI Work — Shard 3: Mechanical Gates
+# Principle: "Rules that can be guarded, are guarded by mechanical gates."
+s1 [seen]  DRIFT +~fut :theme team +~gen :source rule +~the :condition RELY +~pres :agent #team :theme memory +«prose» ;
+s2 [seen]  GUARD +~pres :agent «gate» +«mechanical» :theme rule +~gen :condition CHECK +~able :agent #«gate» :theme #rule ;
+s3 [seen]  PREVENT +~pres :agent «gate» +«mechanical» :theme «drift» :condition GUARD +~pres :agent #«gate» :theme rule +~gen ;
+s4 [seen]  SAVE +~pres :agent «gate» +«mechanical» :theme attention +~the :recipient worker +~every
+s5 [goal]  PREVENT +~advise :agent team +~the :theme «drift»
+s6 [inf <- s1, s2, s3, s5]  GUARD +~advise +~so :agent team +~the :theme rule +~gen :instrument «gate» +«mechanical» :condition CHECK +~able :agent «gate» +«mechanical» :theme #rule ;

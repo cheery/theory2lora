@@ -1,0 +1,9 @@
+# Lean for Human & AI Work — Shard 2: Working Conditions Matter (Even for Artificial Workers)
+# Principle: "Worker, even if the worker was artificial, their working conditions matter."
+s1 [seen]  MATTER +~pres :theme condition +~pl +«working» :recipient worker +~every
+s2 [seen]  BE +~pres :theme worker +«artificial» :attribute worker
+s3 [seen]  FAIL +~pres :agent worker +~gen :condition BE +~pres :theme condition +~pl +«working» :attribute broken ;
+s4 [seen]  FIX +~pres +not :theme «defect» +~gen :condition BLAME +~pres :agent team +~the :theme worker +~the ;
+s5 [seen]  IMPROVE +~pres :agent team +~the :theme work +~the :condition IMPROVE +~pres :agent #team :theme condition +~pl +«working» ;
+s6 [goal]  IMPROVE +~advise :agent team +~the :theme work +~the
+s7 [inf <- s1, s2, s3, s5, s6]  IMPROVE +~advise +~so :agent team +~the :theme condition +~pl +«working» :recipient worker +~every

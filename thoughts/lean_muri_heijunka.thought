@@ -1,0 +1,10 @@
+# Lean for Human & AI Work — Shard 10: Overburden (Muri) & Leveling (Heijunka) for Human and AI Workers
+# Principle: Overburden (human burnout or AI context overload) and uneven spikes (Mura) cause defects; level the load.
+s1 [seen]  CAUSE +~pres :agent «muri» +~the :theme «defect» +~pl :recipient worker +~every
+s2 [seen]  CREATE +~pres :agent «overload» +«context» :theme «muri» +~the :recipient worker +«artificial»
+s3 [seen]  CREATE +~pres :agent «spike» +~pl :theme «muri» +~the :recipient worker +~every
+s4 [seen]  PREVENT +~pres :agent «heijunka» +~the :theme «muri» +~the
+s5 [seen]  PREVENT +~pres :agent team +~the :theme «overload» +«context» :condition KEEP +~pres :agent #team :theme scope +clean ;
+s6 [goal]  PREVENT +~advise :agent team +~the :theme «overload» +«context»
+s7 [seen]  KEEP +~advise :agent team +~the :theme scope +clean :recipient worker +~every
+s8 [seen]  LEVEL +~advise :agent team +~the :theme work +~the :purpose PREVENT :agent #team :theme «muri» +~the

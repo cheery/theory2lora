@@ -1,0 +1,8 @@
+# Lean for Human & AI Work — Shard 9: Global Flow Over Local Optimization (Bottlenecks)
+# Principle: Optimizing a non-bottleneck step floods the bottleneck and degrades quality; improve the bottleneck.
+s1 [seen]  IMPROVE +~pres +not :agent speed +local :theme «throughput» +«global» :condition BE +~pres +not :theme step +~the :attribute «bottleneck» ;
+s2 [seen]  FLOOD +~pres :agent speed +local :theme «bottleneck» +~the :condition BE +~pres +not :theme step +~the :attribute «bottleneck» ;
+s3 [seen]  HURT +~pres :agent «queue» +large :theme «quality» +~the :location «bottleneck» +~the
+s4 [seen]  IMPROVE +~pres :agent team +~the :theme «throughput» +«global» :condition IMPROVE +~pres :agent #team :theme «bottleneck» +~the ;
+s5 [seen]  FOCUS +~advise :agent team +~the :theme «bottleneck» +~the :purpose IMPROVE :agent #team :theme «throughput» +«global»
+s6 [seen]  FOCUS +~advise +not :agent team +~the :theme speed +local :condition BE +~pres +not :theme step +~the :attribute «bottleneck» ;

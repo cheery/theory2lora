@@ -1,0 +1,14 @@
+# Lean for Human & AI Work — Shard 11: Standards as Baseline Floor, Visual Management, and Safe Escalation
+# Principles:
+#   - "Where there is no standard, there can be no Kaizen" (standard is a floor/baseline, not a ceiling).
+#   - Visual management makes queues, state, and defects visible at a glance.
+#   - Safe escalation (pulling Andon / admitting 'blocked' or 'I do not know' without punishment) prevents bluffing & hidden defects.
+s1 [seen]  MEASURE +~pres +not :agent team +~gen :theme «improvement» +~the :condition HAVE +~pres +not :agent #team :theme «standard» +«baseline» ;
+s2 [seen]  BE +~pres :theme «standard» +~gen :attribute «baseline»
+s3 [seen]  BE +~pres +not :theme «standard» +~gen :attribute «ceiling»
+s4 [seen]  UPDATE +~advise :agent team +~the :theme «standard» +~the :condition IMPROVE +~pres :agent «pdca» +new :theme result +measured ;
+s5 [seen]  EXPOSE +~pres :agent «visual_board» +~the :theme «problem» +~pl +early
+s6 [seen]  HIDE +~pres :agent «status» +buried :theme «problem» +~pl
+s7 [seen]  HIDE +~pres :agent worker +~gen :theme «defect» +~pl :condition PUNISH +~pres :agent team +~the :theme «escalation» +~the ;
+s8 [seen]  BLUFF +~pres :agent worker +«artificial» :condition PUNISH +~pres :agent team +~the :theme «abstention» +~the ;
+s9 [seen]  ALLOW +~advise :agent team +~the :theme «escalation» +safe :recipient worker +~every

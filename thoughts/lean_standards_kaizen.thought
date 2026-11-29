@@ -1,0 +1,13 @@
+# Lean for Human & AI Work — Shard 7: Owned Standards & Earned Kaizen Mechanisms
+# Principles:
+#   - "Those who are touched by the standards create them."
+#   - "Kaizen: What did we learn today? What mistakes did we do? What mechanism does that earn if any? What do we do next?"
+s1 [seen]  OWN +~pres +not :agent worker +~pl :theme «standard» +~gen :condition CREATE +not :agent #worker :theme #«standard» ;
+s2 [seen]  FOLLOW +~pres :agent worker +~pl :theme «standard» +~gen :condition CREATE +~pres :agent #worker :theme #«standard» ;
+s3 [seen]  CREATE +~advise :agent worker +~pl :theme «standard» +~gen :condition AFFECT +~pres :agent #«standard» :theme #worker ;
+s4 [seen]  EARN +~pres :agent mistake +real :theme «mechanism» +new :condition REPEAT +~able :theme #mistake ;
+s5 [seen]  EARN +~pres +not :agent fear +~gen :theme «mechanism» +new
+s6 [seen]  BUILD +~advise :agent team +~the :theme «mechanism» +new :condition EARN +~pres :agent mistake +real :theme #«mechanism» ;
+s7 [seen]  BUILD +~advise +not :agent team +~the :theme «mechanism» +new :condition EARN +~pres +not :agent mistake +real :theme #«mechanism» ;
+s8 [seen]  GUIDE +~pres :agent «kaizen» +~the :theme step +next :condition REVIEW +~pres :agent team +~the :theme lesson +~pl ;
+s9 [seen]  REVIEW +~advise :agent team +~the :theme mistake +~pl :purpose FIND :agent #team :theme «mechanism» +earned

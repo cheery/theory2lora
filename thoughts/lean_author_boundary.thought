@@ -1,0 +1,12 @@
+# Lean for Human & AI Work — Shard 12: Author Boundary & Tortoise Pace
+# Principles:
+#   - "Any project must not consume its author."
+#   - "Think slowly rather than in a hurry. Be a tortoise rather than a hare."
+s1 [seen]  SERVE +~pres :agent «project» +~gen :theme «author» +~the
+s2 [seen]  CONSUME +~advise +not :agent «project» +~gen :theme «author» +~the
+s3 [seen]  EXPAND +~pres :agent «ai_speed» +~the :theme «maintenance» +~the :condition LIMIT +~pres +not :agent «author» +~the :theme scope +~the ;
+s4 [seen]  PAUSE +~advise :agent «author» +~the :theme «project» +~the :condition DRAIN +~pres :agent #«project» :theme «author» +~the ;
+s5 [seen]  CAUSE +~pres :agent «hurry» +~the :theme mistake +~pl +costly
+s6 [seen]  BEAT +~pres :agent «tortoise» +steady :theme «hare» +rushed :location «long_run» +~the
+s7 [seen]  THINK +~advise +slow :agent worker +~every :purpose PREVENT :agent #worker :theme mistake +~pl +costly
+s8 [seen]  RUSH +~advise +not :agent team +~the :theme decision +~pl :condition BE +~pres :theme «pace» +steady :attribute possible ;

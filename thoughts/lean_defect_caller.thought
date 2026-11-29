@@ -1,0 +1,10 @@
+# Lean for Human & AI Work — Shard 4: Defect Is a Caller, Not a Verdict (Jidoka / Andon)
+# Principle: "Defect is a caller, not a verdict."
+s1 [seen]  BE +~pres :theme «defect» +~gen :attribute «caller»
+s2 [seen]  BE +~pres +not :theme «defect» +~gen :attribute «verdict»
+s3 [seen]  REPEAT +~fut :theme «defect» +~gen :condition HIDE +~pres :agent team +~the :theme #«defect» ;
+s4 [seen]  REPEAT +~fut :theme «defect» +~gen :condition BLAME +~pres :agent team +~the :theme worker +~the ;
+s5 [seen]  EXPOSE +~pres :agent team +~the :theme cause +~the +«systemic» :condition STOP +~pres :agent #team :theme line +~the :cause FIND +~pres :agent #team :theme «defect» +~gen ;
+s6 [seen]  FIX +~pres :agent team +~the :theme system +~the :condition EXPOSE +~pres :agent #team :theme cause +~the +«systemic» ;
+s7 [goal]  PREVENT +~advise :agent team +~the :theme @s3
+s8 [inf <- s1, s3, s4, s5, s6, s7]  STOP +~advise +~so :agent team +~the :theme line +~the :purpose FIX :agent #team :theme system +~the :condition FIND +~pres :agent #team :theme «defect» +~gen ;
